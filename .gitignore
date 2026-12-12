@@ -26,7 +26,8 @@ skills-lock.json
 .adal/
 .agent/
 .augment/
-.claude/
+.claude/*
+!.claude/settings.json
 .cline/
 .codebuddy/
 .commandcode/
